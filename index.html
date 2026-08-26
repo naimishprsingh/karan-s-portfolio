@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karan Pratap Singh — Builds Things That Ship</title>
+<meta name="description" content="Karan Pratap Singh · Websites, UI/UX, delivery systems, WhatsApp order integrations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Route line: runs the full page, acts as scroll progress + visual spine -->
+<div class="route-line" aria-hidden="true">
+  <div class="route-line__fill" id="routeFill"></div>
+</div>
+
+<header class="topbar">
+  <a href="#" class="topbar__mark">KARAN PRATAP SINGH</a>
+  <nav class="topbar__nav">
+    <a href="#work">Work</a>
+    <a href="#services">Services</a>
+    <a href="#process">Process</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="#contact" class="topbar__cta">Start a build</a>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="origin" data-stop="ORIGIN">
+    <div class="hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow eyebrow--stamp">STOP 01 / ORIGIN</p>
+        <h1 class="hero__headline">
+          KARAN BUILDS<br>
+          THINGS THAT<br>
+          <span class="hero__headline-accent">SHIP.</span>
+        </h1>
+        <p class="hero__sub">
+          Websites, product UI/UX, and the delivery &amp; ordering systems behind them —
+          including WhatsApp-native checkout flows that turn a chat into a confirmed order.
+        </p>
+        <div class="hero__actions">
+          <a href="#work" class="btn btn--primary">See the work</a>
+          <a href="#contact" class="btn btn--ghost">Get a quote</a>
+        </div>
+      </div>
+
+      <div class="hero__widget" role="img" aria-label="Mock WhatsApp order flow showing status moving from order placed to delivered">
+        <div class="chat-card">
+          <div class="chat-card__head">
+            <span class="chat-card__dot"></span>
+            <span class="chat-card__title">Order Bot</span>
+            <span class="chat-card__status" id="chatStatus">online</span>
+          </div>
+          <div class="chat-card__body" id="chatBody">
+            <div class="bubble bubble--in">Hey! I'd like to order the combo 🍔</div>
+            <div class="bubble bubble--out">Got it — confirming your order now.</div>
+          </div>
+          <div class="tracker">
+            <div class="tracker__step" data-step="1">
+              <span class="tracker__dot"></span><span>Order placed</span>
+            </div>
+            <div class="tracker__step" data-step="2">
+              <span class="tracker__dot"></span><span>Preparing</span>
+            </div>
+            <div class="tracker__step" data-step="3">
+              <span class="tracker__dot"></span><span>Out for delivery</span>
+            </div>
+            <div class="tracker__step" data-step="4">
+              <span class="tracker__dot"></span><span>Delivered</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services" id="services" data-stop="IN TRANSIT">
+    <p class="eyebrow eyebrow--stamp">STOP 02 / IN TRANSIT</p>
+    <h2 class="section-title">What gets built</h2>
+    <div class="services__grid">
+      <article class="service-card">
+        <span class="service-card__index">01</span>
+        <h3>Website Design &amp; Build</h3>
+        <p>Marketing sites and web apps, designed and coded — fast, responsive, and easy for you to update.</p>
+      </article>
+      <article class="service-card">
+        <span class="service-card__index">02</span>
+        <h3>UI/UX Design</h3>
+        <p>Interfaces people don't have to think about. Wireframes through to polished, tested screens.</p>
+      </article>
+      <article class="service-card">
+        <span class="service-card__index">03</span>
+        <h3>Delivery System Implementation</h3>
+        <p>Order intake, dispatch, live status, and routing — the operational backbone behind a storefront.</p>
+      </article>
+      <article class="service-card">
+        <span class="service-card__index">04</span>
+        <h3>WhatsApp Order Integration</h3>
+        <p>Turn a WhatsApp chat into a real order: menus, confirmations, payment links, and status updates.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section class="work" id="work" data-stop="MANIFEST">
+    <p class="eyebrow eyebrow--stamp">STOP 03 / MANIFEST</p>
+    <h2 class="section-title">Selected work</h2>
+    <div class="work__grid">
+
+      <article class="work-card">
+        <div class="work-card__label">PROJECT — 001</div>
+        <div class="work-card__thumb" data-tag="AI Agent"></div>
+        <h3>Peace Mode</h3>
+        <p>An AI travel itinerary agent — plans trips and suggests routes, stops, and timing so you don't have to.</p>
+        <a href="#" class="work-card__link">View case study →</a>
+      </article>
+
+      <article class="work-card">
+        <div class="work-card__label">PROJECT — 002</div>
+        <div class="work-card__thumb" data-tag="Finance Tool"></div>
+        <h3>Figure Out Your Bucks</h3>
+        <p>A retirement calculator that works out projections by tax basis, not just raw contribution totals.</p>
+        <a href="#" class="work-card__link">View case study →</a>
+      </article>
+
+      <article class="work-card">
+        <div class="work-card__label">PROJECT — 003</div>
+        <div class="work-card__thumb" data-tag="Super App"></div>
+        <h3>Core</h3>
+        <p>A super app built around a structured take on note-taking — one place for Gen Z to manage their daily native means.</p>
+        <a href="#" class="work-card__link">View case study →</a>
+      </article>
+
+      <article class="work-card">
+        <div class="work-card__label">PROJECT — 004</div>
+        <div class="work-card__thumb" data-tag="Web + Content"></div>
+        <h3>RecipeHeaven</h3>
+        <p>A website for figuring out recipes — built to make finding and following one painless.</p>
+        <a href="#" class="work-card__link">View case study →</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="process" id="process" data-stop="ROUTE">
+    <p class="eyebrow eyebrow--stamp">STOP 04 / ROUTE</p>
+    <h2 class="section-title">How a build moves</h2>
+    <ol class="process__list">
+      <li><span class="process__num">01</span><div><h4>Brief</h4><p>Scope the problem, the users, and what "done" looks like.</p></div></li>
+      <li><span class="process__num">02</span><div><h4>Design</h4><p>Wireframes → visual system → clickable prototype.</p></div></li>
+      <li><span class="process__num">03</span><div><h4>Build</h4><p>Front end, back end, and any integrations (payments, WhatsApp, dispatch).</p></div></li>
+      <li><span class="process__num">04</span><div><h4>Ship</h4><p>Deploy, test with real orders, and hand over something you can run.</p></div></li>
+    </ol>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact" data-stop="DELIVERED">
+    <p class="eyebrow eyebrow--stamp eyebrow--stamp-light">STOP 05 / DELIVERED</p>
+    <h2 class="contact__headline">Got something to ship?</h2>
+    <p class="contact__sub">Tell me what you're building — a site, a product, or the system that gets orders out the door.</p>
+    <a href="mailto:krnextra.info@gmail.com" class="btn btn--primary btn--lg">krnextra.info@gmail.com</a>
+    <div class="contact__socials">
+      <a href="https://github.com/naimishprsingh" target="_blank" rel="noopener">GitHub</a>
+      <a href="tel:+91638881120">Phone</a>
+      <a href="https://wa.me/91638881120" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>© <span id="year"></span> Karan Pratap Singh</span>
+  <span>Built &amp; shipped by hand</span>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
